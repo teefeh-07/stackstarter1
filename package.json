@@ -1,0 +1,18 @@
+{
+  "name": "stackstarter",
+  "version": "2.0.0",
+  "description": "Stackstarter crowdfunding platform - Clarity 4",
+  "scripts": {
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@stacks/clarinet-sdk": "^3.10.0",
+    "@stacks/transactions": "^6.12.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "vitest": "^1.0.0",
+    "vitest-environment-clarinet": "^3.0.2"
+  }
+}
